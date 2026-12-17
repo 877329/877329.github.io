@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact and soccer survey page." />
+    <meta property="og:title" content="Soccer Survey" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Share your soccer preferences." />
+    <title>Soccer Survey</title>
+    <link rel="stylesheet" href="../assets/css/styles.css" />
+  </head>
+
+  <body>
+    <a href="#main-content">Skip to main content</a>
+
+    <header>
+      <h1>Soccer Survey</h1>
+
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Soccer Survey</a>
+        <a href="https://www.fifa.com/" target="_blank" rel="noopener">FIFA</a>
+      </nav>
+    </header>
+    <main id="main-content">
+      <h2>Contact</h2>
+      <p>This is a simple survey for soccer fans.</p>
+      <section>
+        <h2>Contact Information</h2>
+        <p>
+          Email:
+          <a href="contact@fifa.org">contact@fifa.org</a>
+        </p>
+        <p>
+          Website:
+          <a href="https://www.fifa.com/" target="_blank" rel="noopener">
+            FIFA Website
+          </a>
+        </p>
+      </section>
+      <!-- FORM -->
+      <section>
+        <h2>Soccer Survey</h2>
+        <p>
+          This is a practice form. It does not save or email responses because
+          it is not connected to a server.
+        </p>
+        <form action="#" method="get">
+          <fieldset>
+            <legend>Tell Us About Soccer</legend>
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              required
+              minlength="2"
+              maxlength="30"
+              placeholder="Your name"
+              autocomplete="name"
+            />
+            <br /><br />
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              required
+              autocomplete="email"
+            />
+            <br /><br />
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="5" max="100" />
+            <br /><br />
+            <label for="player">Favorite Player:</label>
+            <input
+              type="text"
+              id="player"
+              name="player"
+              placeholder="Favorite player"
+            />
+            <br /><br />
+            <label for="jersey">Jersey Number:</label>
+            <input
+              type="text"
+              id="jersey"
+              name="jersey"
+              maxlength="2"
+              inputmode="numeric"
+            />
+            <br /><br />
+            <label for="interest"> How much do you like soccer? </label>
+            <input
+              type="range"
+              id="interest"
+              name="interest"
+              min="1"
+              max="10"
+              value="5"
+            />
+            <br /><br />
+            <label for="league">Favorite League:</label>
+            <select id="league" name="league">
+              <option value="">Choose one</option>
+              <option value="premier">Premier League</option>
+              <option value="laliga">La Liga</option>
+              <option value="mls">MLS</option>
+              <option value="other">Other</option>
+            </select>
+            <br /><br />
+            <input type="checkbox" id="playing" name="playing" value="yes" />
+            <label for="playing">I play soccer</label>
+            <br /><br />
+            <fieldset>
+              <legend>Favorite Position</legend>
+              <input
+                type="radio"
+                id="forward"
+                name="position"
+                value="forward"
+              />
+              <label for="forward">Forward</label>
+              <input
+                type="radio"
+                id="midfield"
+                name="position"
+                value="midfield"
+              />
+              <label for="midfield">Midfielder</label>
+              <input
+                type="radio"
+                id="defense"
+                name="position"
+                value="defense"
+              />
+              <label for="defense">Defender</label>
+              <input
+                type="radio"
+                id="goalkeeper"
+                name="position"
+                value="goalkeeper"
+              />
+              <label for="goalkeeper">Goalkeeper</label>
+            </fieldset>
+            <br />
+            <label for="comments">Comments:</label>
+            <textarea
+              id="comments"
+              name="comments"
+              rows="4"
+              cols="35"
+              maxlength="300"
+              placeholder="Write about soccer"
+            ></textarea>
+            <br /><br />
+            <label for="readonly">Readonly Example:</label>
+            <input id="readonly" value="Soccer Survey" readonly />
+            <br /><br />
+            <label for="disabled">Disabled Example:</label>
+            <input id="disabled" value="Unavailable" disabled />
+            <br /><br />
+            <button type="submit">Submit Survey</button>
+            <button type="reset">Reset</button>
+          </fieldset>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>
+        The World of Soccer -
+        <a href="../index.html">Return Home</a>
+        or
+        <a href="about.html">Read About Soccer</a>
+      </p>
+      <abbr title="Hypertext Markup Language">HTML</abbr> 
+      <address>by Soccer Fan</address> 
+      <time datetime="2024-06-15">June 15, 2024</time>
+    </footer>
+  </body>
+</html>
